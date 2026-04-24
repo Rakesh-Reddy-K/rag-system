@@ -1,0 +1,23 @@
+# ── Core LangChain ────────────────────────────────────────────────────────────
+langchain
+langchain-community
+langchain-text-splitters
+
+# ── PDF Loading ───────────────────────────────────────────────────────────────
+pypdf
+
+# ── Embeddings (local, no API key needed) ─────────────────────────────────────
+langchain-huggingface
+sentence-transformers
+
+# ── Vector Store ──────────────────────────────────────────────────────────────
+chromadb
+langchain-chroma
+
+# ── Groq LLM ──────────────────────────────────────────────────────────────────
+groq
+langchain-groq
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv
+tqdm

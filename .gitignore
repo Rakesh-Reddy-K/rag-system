@@ -1,0 +1,14 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# ChromaDB (large binary, re-index locally)
+chroma_db/
+
+# VS Code
+.vscode/
+
+# PDFs (usually large/private)
+data/
